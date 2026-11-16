@@ -1418,11 +1418,14 @@ select.form-control { cursor: pointer; }
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.6fr 1fr 1fr;
-  gap: clamp(2rem, 5vw, 3.5rem);
+  grid-template-columns: 1.4fr 1.1fr 0.8fr 1.2fr;
+  gap: clamp(2rem, 4vw, 3rem);
   padding-bottom: clamp(2rem, 4vw, 3rem);
 }
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
   .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
 }
 .footer-brand img {
@@ -1491,6 +1494,12 @@ select.form-control { cursor: pointer; }
   max-width: none;
   margin: 0;
 }
+.prestation-faq h3 {
+  font-size: 1.02rem;
+  color: var(--c-dark-navy);
+  margin: 1.4rem 0 0.4rem;
+}
+.prestation-faq h3:first-child { margin-top: 0.5rem; }
 .prestation-aside {
   position: sticky;
   top: calc(var(--nav-h) + 1.5rem);
