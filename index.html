@@ -138,8 +138,27 @@
       <div class="hero-visuel">
         <span class="hero-boussole" aria-hidden="true"></span>
         <figure class="tirage hero-photo" style="--r:2.5deg">
-          <img src="img/jddphotopp.webp" width="700" height="791" fetchpriority="high" alt="Jean-David Debras accroupi dans un champ avec un de ses chiens">
+          <img src="img/photos/themis-foret-900.webp" srcset="img/photos/themis-foret-480.webp 480w, img/photos/themis-foret-900.webp 900w" sizes="(max-width: 600px) 86vw, (max-width: 900px) 290px, 360px" width="480" height="600" fetchpriority="high" alt="Thémis, chienne blanche aux oreilles noires, assise dans un sous-bois, la tête levée" style="object-position:center 50%">
         </figure>
+        <script>
+          // Une photo de Thémis différente à chaque visite (la forêt reste si le script ne tourne pas).
+          // Le 4e champ cadre la photo pour que Thémis reste visible dans les formats recadrés.
+          (function () {
+            var photos = [
+              ['themis-foret', 900, "Thémis, chienne blanche aux oreilles noires, assise dans un sous-bois, la tête levée", '50%'],
+              ['themis-plage', 960, "Thémis qui court vers l'objectif sur le sable mouillé, gueule ouverte", '45%'],
+              ['themis-paille', 960, "Thémis assise en haut d'un gros rouleau de paille, dans un champ moissonné au soleil couchant", '18%'],
+              ['themis-soleil', 960, "Thémis et un autre chien noir et blanc dans l'herbe au soleil, qui lèvent les yeux vers l'objectif", '60%']
+            ];
+            var p = photos[Math.floor(Math.random() * photos.length)];
+            var img = document.currentScript.previousElementSibling.querySelector('img');
+            var base = 'img/photos/' + p[0];
+            img.srcset = base + '-480.webp 480w, ' + base + '-' + p[1] + '.webp ' + p[1] + 'w';
+            img.src = base + '-' + p[1] + '.webp';
+            img.alt = p[2];
+            img.style.objectPosition = 'center ' + p[3];
+          })();
+        </script>
         <figure class="tirage hero-photo-2" style="--r:-7deg">
           <img src="img/photos/chiot-corgi-480.webp" width="480" height="600" alt="Chiot corgi qui lève les yeux vers l'éducateur">
         </figure>

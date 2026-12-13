@@ -2131,7 +2131,6 @@ select.form-control { cursor: pointer; }
   width: 70%;
   z-index: 1;
 }
-.hero-photo img { object-position: center 38%; }
 .hero-photo-2 {
   position: absolute;
   left: 0;
@@ -2178,7 +2177,7 @@ select.form-control { cursor: pointer; }
     aspect-ratio: 16 / 10;
   }
   .hero-photo { top: 7%; right: 3%; width: 64%; }
-  .hero-photo img { aspect-ratio: 4 / 3; object-position: center 62%; }
+  .hero-photo img { aspect-ratio: 4 / 3; }
   .hero-photo-2 { width: 29%; left: 3%; }
   .hero-tampon { width: 21%; top: -2%; left: 5%; }
   .hero-boussole { width: 44%; right: -8%; bottom: -14%; }
@@ -2189,7 +2188,7 @@ select.form-control { cursor: pointer; }
      largeur, avec la bande blanche épaisse en bas comme un vrai Polaroid. */
   .hero-visuel { max-width: 400px; aspect-ratio: 1 / 0.98; }
   .hero-photo { top: 2%; right: 1%; width: 86%; padding: 8px 8px 2.1rem; }
-  .hero-photo img { aspect-ratio: 1 / 0.92; object-position: center 64%; }
+  .hero-photo img { aspect-ratio: 1 / 0.92; }
   .hero-photo-2 { width: 31%; left: 0; bottom: 1%; }
   .hero-tampon { width: 25%; top: -3%; left: -1%; }
   .hero-boussole { width: 52%; right: -16%; bottom: -10%; opacity: 0.16; }
