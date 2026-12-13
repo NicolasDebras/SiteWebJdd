@@ -1,3 +1,21 @@
+// ─── RECHARGEMENT : RETOUR EN HAUT ────────────────────────
+// Au rechargement, le navigateur remettait la page là où on était, ou sur
+// la section #services si l'adresse l'avait gardée (bouton « Voir les
+// prestations ») : on repart du haut, sur la photo d'ouverture.
+// Le bouton retour et les liens vers une section ne changent pas.
+(() => {
+  const nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  if (!nav || nav.type !== 'reload') return;
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+    window.addEventListener('pagehide', () => { history.scrollRestoration = 'auto'; });
+  }
+  if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+  const enHaut = () => window.scrollTo({ top: 0, behavior: 'instant' });
+  enHaut();
+  window.addEventListener('load', enHaut, { once: true });
+})();
+
 // ─── NAVIGATION ───────────────────────────────────────────
 const navbar    = document.getElementById('navbar');
 const hamburger = document.getElementById('hamburger');
