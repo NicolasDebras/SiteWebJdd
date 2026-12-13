@@ -2123,13 +2123,44 @@ select.form-control { cursor: pointer; }
 @media (max-width: 900px) {
   .hero-inner {
     grid-template-columns: minmax(0, 1fr);
-    padding-top: calc(var(--nav-h) + 2rem);
-    padding-bottom: 7rem;
+    gap: 1.6rem;
+    align-content: start;
+    padding-top: calc(var(--nav-h) + 1.4rem);
+    padding-bottom: 6.5rem;
   }
-  .hero-visuel { max-width: 420px; }
+  /* Sur écran étroit, la photo passe avant le texte, en format paysage
+     compact : on voit Jean-David et un chien dès l'ouverture de la page. */
+  .hero-visuel {
+    order: -1;
+    max-width: 440px;
+    aspect-ratio: 16 / 10;
+  }
+  .hero-photo { top: 7%; right: 3%; width: 64%; }
+  .hero-photo img { aspect-ratio: 4 / 3; object-position: center 62%; }
+  .hero-photo-2 { width: 29%; left: 3%; }
+  .hero-tampon { width: 21%; top: -2%; left: 5%; }
+  .hero-boussole { width: 44%; right: -8%; bottom: -14%; }
 }
-@media (max-width: 480px) {
-  .hero .hero-cta .btn { flex: 1 1 auto; }
+@media (max-width: 600px) {
+  .hero-inner { gap: 1.1rem; padding-top: calc(var(--nav-h) + 0.9rem); }
+  /* Sur téléphone, une seule grande photo instantanée, presque pleine
+     largeur, avec la bande blanche épaisse en bas comme un vrai Polaroid. */
+  .hero-visuel { max-width: 400px; aspect-ratio: 1 / 0.98; }
+  .hero-photo { top: 2%; right: 1%; width: 86%; padding: 8px 8px 2.1rem; }
+  .hero-photo img { aspect-ratio: 1 / 0.92; object-position: center 64%; }
+  .hero-photo-2 { width: 31%; left: 0; bottom: 1%; }
+  .hero-tampon { width: 25%; top: -3%; left: -1%; }
+  .hero-boussole { width: 52%; right: -16%; bottom: -10%; opacity: 0.16; }
+  .hero-kicker { font-size: 1.4rem; margin-bottom: 0.2rem; }
+  .hero .hero-title { font-size: clamp(1.75rem, 7.6vw, 2.3rem); margin-bottom: 0.5rem; }
+  .hero .hero-slogan { font-size: 1.3rem; margin: 0 0 0.9rem; }
+  .hero-lead { font-size: var(--fs-md); line-height: 1.6; margin-bottom: 1.3rem; }
+  .hero .hero-cta { gap: 0.6rem; flex-wrap: nowrap; }
+  .hero .hero-cta .btn { flex: 1 1 auto; padding-inline: 1rem; }
+  .hero-tel { margin-top: 0.9rem; }
+}
+@media (max-width: 359px) {
+  .hero .hero-cta { flex-wrap: wrap; }
 }
 .services-header .section-title { margin-bottom: 0; }
 .services-header .section-sub { margin: 0 0 0.3rem; }
@@ -2248,6 +2279,8 @@ a.footer-contact-line:hover { color: #fff; }
   .hero-photo { animation: posePhoto 1s cubic-bezier(.17, .89, .32, 1.1) both; }
   .hero-photo-2 { animation: posePhoto 1s cubic-bezier(.17, .89, .32, 1.1) 0.35s both; }
   .hero-tampon { animation: tampon 0.6s cubic-bezier(.3, 1.6, .5, 1) 0.8s both; }
+  /* La photo se « développe » comme un instantané qui sort de l'appareil */
+  .hero-photo img { animation: developpe 2.6s cubic-bezier(.3, .1, .3, 1) 0.15s both; }
   .footer::before,
   .bateau-perdu { animation: tangue 5s ease-in-out infinite; }
 }
@@ -2267,6 +2300,11 @@ a.footer-contact-line:hover { color: #fff; }
 @keyframes posePhoto {
   from { transform: translateY(40px) rotate(calc(var(--r) * 3)); }
   to   { transform: rotate(var(--r)); }
+}
+@keyframes developpe {
+  0%   { filter: brightness(1.9) contrast(0.45) saturate(0) sepia(0.5); }
+  45%  { filter: brightness(1.25) contrast(0.8) saturate(0.4) sepia(0.35); }
+  100% { filter: none; }
 }
 @keyframes tampon {
   from { opacity: 0; transform: scale(1.8) rotate(-30deg); }
