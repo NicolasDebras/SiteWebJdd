@@ -414,6 +414,23 @@ if (visionneuse && typeof visionneuse.showModal === 'function') {
   const vLien  = visionneuse.querySelector('.visionneuse-lien');
   const vFermer = visionneuse.querySelector('.visionneuse-fermer');
 
+  const montrerImage = (src, alt) => {
+    vVideo.hidden = true;
+    vVideo.pause();
+    vVideo.removeAttribute('src');
+    vImg.hidden = false;
+    vImg.src = src;
+    vImg.alt = alt;
+  };
+  const ouvrir = (lien) => {
+    // Sans lien vers une prestation (pages intérieures), le bouton est masqué
+    if (vLien) vLien.hidden = !lien;
+    if (lien) { vLien.href = lien.href; vLien.textContent = lien.texte; }
+    visionneuse.showModal();
+    vFermer.focus();
+  };
+
+  // Accueil : photos de « Sur le terrain », avec un lien vers la prestation
   document.querySelectorAll('.terrain-item .tirage').forEach(t => {
     t.addEventListener('click', (e) => {
       e.preventDefault();
@@ -427,17 +444,18 @@ if (visionneuse && typeof visionneuse.showModal === 'function') {
         vVideo.play().catch(() => {});
       } else {
         const img = t.querySelector('img.on') || t.querySelector('img');
-        vVideo.hidden = true;
-        vVideo.pause();
-        vVideo.removeAttribute('src');
-        vImg.hidden = false;
-        vImg.src = t.dataset.grand || img.currentSrc || img.src;
-        vImg.alt = img.alt;
+        montrerImage(t.dataset.grand || img.currentSrc || img.src, img.alt);
       }
-      vLien.href = t.getAttribute('href');
-      vLien.textContent = t.dataset.prestation || 'Voir la prestation';
-      visionneuse.showModal();
-      vFermer.focus();
+      ouvrir({ href: t.getAttribute('href'), texte: t.dataset.prestation || 'Voir la prestation' });
+    });
+  });
+
+  // Pages intérieures : un clic sur une photo l'agrandit
+  document.querySelectorAll('.tirage .zoom').forEach(a => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      montrerImage(a.href, a.querySelector('img').alt);
+      ouvrir(null);
     });
   });
 

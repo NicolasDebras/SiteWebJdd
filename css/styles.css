@@ -1810,6 +1810,28 @@ select.form-control { cursor: pointer; }
   margin: 0.4rem 0.4rem 1.5rem 2.2rem;
 }
 .tirage-flottant + h2 { margin-top: 0; }
+
+/* Carnet de terrain : quelques tirages au fil d'une page prestation */
+.carnet-terrain { clear: both; margin: 2.4rem 0 2.8rem; }
+.legal-content .carnet-titre {
+  font-family: var(--font-hand);
+  font-size: var(--fs-2xl);
+  line-height: 1.1;
+  color: var(--c-primary);
+  transform: rotate(-1.5deg);
+  transform-origin: left bottom;
+  margin: 0 0 1.3rem;
+}
+.carnet-grille {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.3rem;
+  align-items: start;
+}
+.carnet-grille .tirage:nth-child(even) { margin-top: 0.9rem; }
+@media (max-width: 640px) {
+  .carnet-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 1.1rem; }
+}
 .tirage-flottant.tirage-video { max-width: 250px; }
 @media (max-width: 640px) {
   /* Sur téléphone, comme à l'accueil : une grande photo instantanée qui
@@ -1873,6 +1895,9 @@ select.form-control { cursor: pointer; }
   flex: none;
 }
 .visionneuse-fermer svg { width: 20px; height: 20px; }
+.visionneuse-fermer { margin-left: auto; }
+.visionneuse-lien[hidden] { display: none; }
+.tirage .zoom { display: block; cursor: zoom-in; }
 .visionneuse-fermer:focus-visible { outline: 3px solid var(--c-secondary); outline-offset: 2px; }
 @media (prefers-reduced-motion: no-preference) {
   .visionneuse[open] .tirage { animation: visionneuseIn 0.45s cubic-bezier(.17, .89, .32, 1.12); }

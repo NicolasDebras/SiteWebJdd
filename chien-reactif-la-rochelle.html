@@ -177,9 +177,6 @@
   <section class="prestation-section">
     <div class="container prestation-grid">
       <article class="legal-content prestation-content fade-in">
-          <figure class="tirage tirage-flottant a-poser" data-vt="vt-reactif" style="--r:-1.5deg">
-            <img src="img/photos/berger-australien-480.webp" srcset="img/photos/berger-australien-480.webp 480w, img/photos/berger-australien-960.webp 960w" sizes="(max-width: 640px) 78vw, 290px" width="480" height="600" loading="lazy" alt="Berger australien tricolore assis, concentré sur l'éducateur">
-          </figure>
           <h2>Comprendre avant d'agir</h2>
           <p>Après un bilan approfondi, je mets en place un protocole de rééducation progressif, basé exclusivement sur le renforcement positif, pour restaurer la confiance et apaiser durablement le comportement de votre chien.</p>
           <p>Un chien qui grogne, aboie ou se jette au bout de sa laisse n'est pas « méchant » : il exprime une émotion — souvent de la peur, de la frustration ou de l'inconfort — face à une situation qu'il ne sait pas gérer. Identifier ce qui déclenche ces réactions est la première étape pour l'aider. Plutôt que de réprimer ces réactions, nous travaillons sur leur cause, pour que votre chien apprenne peu à peu à se sentir en sécurité.</p>
@@ -192,6 +189,24 @@
             <li>Des séances sur-mesure, au rythme de votre chien, basées exclusivement sur le renforcement positif.</li>
             <li>Des repères concrets pour mieux vivre le quotidien entre les séances.</li>
           </ul>
+
+          <div class="carnet-terrain" role="group" aria-labelledby="carnet-aslan">
+            <p class="carnet-titre" id="carnet-aslan">Sur le terrain avec Aslan</p>
+            <div class="carnet-grille">
+              <figure class="tirage a-poser" style="--r:-2.5deg">
+                <a class="zoom" href="img/photos/aslan-1-grand.webp"><img src="img/photos/aslan-1-480.webp" srcset="img/photos/aslan-1-480.webp 480w, img/photos/aslan-1-960.webp 960w" sizes="(max-width: 640px) 45vw, 180px" width="480" height="600" loading="lazy" alt="Aslan, chien au poil fauve, en longe sur un chemin de campagne, suivi par un groupe de promeneurs"></a>
+              </figure>
+              <figure class="tirage a-poser" style="--r:2deg;--d:.08s">
+                <a class="zoom" href="img/photos/aslan-2-grand.webp"><img src="img/photos/aslan-2-480.webp" srcset="img/photos/aslan-2-480.webp 480w, img/photos/aslan-2-960.webp 960w" sizes="(max-width: 640px) 45vw, 180px" width="480" height="600" loading="lazy" alt="Aslan qui flaire le chemin au bout de sa longe, au milieu du groupe, au soleil couchant"></a>
+              </figure>
+              <figure class="tirage a-poser" style="--r:-1.5deg;--d:.16s">
+                <a class="zoom" href="img/photos/aslan-3-grand.webp"><img src="img/photos/aslan-3-480.webp" srcset="img/photos/aslan-3-480.webp 480w, img/photos/aslan-3-960.webp 960w" sizes="(max-width: 640px) 45vw, 180px" width="480" height="600" loading="lazy" alt="Aslan, muselé, marche calmement en longe devant un groupe de quatre personnes, sur un chemin en sous-bois"></a>
+              </figure>
+              <figure class="tirage a-poser" style="--r:3deg;--d:.24s">
+                <a class="zoom" href="img/photos/aslan-4-grand.webp"><img src="img/photos/aslan-4-480.webp" srcset="img/photos/aslan-4-480.webp 480w, img/photos/aslan-4-960.webp 960w" sizes="(max-width: 640px) 45vw, 180px" width="480" height="600" loading="lazy" alt="Dans un pré au soleil, plusieurs chiens calmes autour de l'éducateur, dont un chien fauve couché"></a>
+              </figure>
+            </div>
+          </div>
 
           <h2>Pourquoi un tarif sur devis ?</h2>
           <p>Chaque situation est différente : les tarifs marqués « sur devis » sont ajustés après un premier échange, en fonction du chien, de ses besoins et du nombre de séances nécessaires.</p>
@@ -321,6 +336,19 @@
       </div>
     </div>
   </footer>
+
+  <dialog class="visionneuse" id="visionneuse" aria-label="Photo en grand">
+    <figure class="tirage">
+      <img src="data:," alt="" hidden>
+      <video muted loop playsinline controls hidden></video>
+    </figure>
+    <div class="visionneuse-bas">
+      <a class="btn btn-primary visionneuse-lien" href="/" hidden>Voir la prestation</a>
+      <button class="visionneuse-fermer" type="button" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </dialog>
 
   <script src="js/main.js"></script>
 </body>
