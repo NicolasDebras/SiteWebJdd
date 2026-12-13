@@ -537,39 +537,39 @@ input, textarea, select { font-family: var(--font); }
 .service-tag {
   display: inline-block;
   margin-top: 1.25rem;
-  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--c-primary);
   padding: 0.3rem 0.75rem;
   background: var(--c-light-blue);
   border-radius: var(--radius-pill);
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-size: var(--fs-xs);
 }
 .service-duration {
   display: inline-block;
   margin-top: 1.25rem;
-  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: #fff;
   padding: 0.3rem 0.75rem;
   background: var(--c-primary);
   border-radius: var(--radius-pill);
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-size: var(--fs-xs);
 }
 .service-tag ~ .service-duration { margin-left: 0.4rem; }
 .service-price {
   display: inline-block;
   margin-top: 1.25rem;
-  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--c-darkest);
   padding: 0.3rem 0.75rem;
   background: var(--c-secondary);
   border-radius: var(--radius-pill);
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-size: var(--fs-xs);
 }
 .service-tag ~ .service-price { margin-left: 0.4rem; }
 .modal-price-row {
@@ -581,11 +581,11 @@ input, textarea, select { font-family: var(--font); }
   border-top: 1px solid var(--c-light-blue);
 }
 .modal-price-row > span:first-child {
-  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--c-blue-dark);
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: var(--fs-sm);
 }
 .modal-price-row .service-price {
   margin: 0;
@@ -1355,14 +1355,15 @@ body.modal-open { overflow: hidden; }
 .c-icon svg { width: 20px; height: 20px; color: white; }
 .c-text strong {
   display: block;
-  font-size: var(--fs-xs);
+  font-size: var(--fs-sm);
   font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--c-primary);
-  margin-bottom: 0.2rem;
+  margin-bottom: 0.1rem;
 }
-.c-text span { font-size: var(--fs-sm); color: var(--c-dark-navy); }
+.c-text span { font-size: var(--fs-md); color: var(--c-dark-navy); overflow-wrap: anywhere; }
+a.contact-item { transition: background var(--transition), transform var(--transition); }
+a.contact-item:hover { background: #c3e5fb; transform: translateX(4px); }
+a.contact-item:hover .c-text span { text-decoration: underline; text-decoration-color: var(--c-secondary); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 
 /* Form */
 .contact-form-wrap {
@@ -1388,11 +1389,9 @@ body.modal-open { overflow: hidden; }
 .form-group { margin-bottom: 1.15rem; }
 .form-group label {
   display: block;
-  font-size: var(--fs-xs);
+  font-size: var(--fs-sm);
   font-weight: 700;
   color: var(--c-dark-navy);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
   margin-bottom: 0.4rem;
 }
 .form-group label .req { color: var(--c-mid-blue); margin-left: 2px; }
@@ -1602,11 +1601,11 @@ select.form-control { cursor: pointer; }
 .prestation-infos .service-tag,
 .prestation-infos .service-duration { margin: 0; text-align: right; }
 .prestation-info-label {
-  font-size: var(--fs-xs);
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--c-blue-dark);
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: var(--fs-sm);
 }
 .prestation-aside .btn { width: 100%; }
 .prestation-aside-note {
@@ -2075,20 +2074,12 @@ select.form-control { cursor: pointer; }
 @keyframes iPorteReste {
   to { fill: var(--c-secondary); }
 }
+/* =============================================
+   CARNET DE BORD
+   Couche visuelle commune : annotations manuscrites, bandeaux alignés à
+   gauche avec une boussole, bloc contact signé, billets de traversée.
+   ============================================= */
 .text-center .section-label { transform-origin: center bottom; }
-.service-tag,
-.service-duration,
-.service-price {
-  text-transform: none;
-  letter-spacing: 0.01em;
-  font-size: var(--fs-xs);
-}
-.prestation-info-label,
-.modal-price-row > span:first-child {
-  text-transform: none;
-  letter-spacing: 0;
-  font-size: var(--fs-sm);
-}
 .hero-bg::before {
   content: '';
   position: absolute;
