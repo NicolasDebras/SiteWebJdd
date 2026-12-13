@@ -120,21 +120,30 @@
 
   <!-- ═══════════════ HERO ═══════════════ -->
   <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-bg" aria-hidden="true">
-      <div class="orb" style="width:500px;height:500px;top:-100px;right:-80px;--dur:22s;--delay:-4s"></div>
-      <div class="orb" style="width:350px;height:350px;bottom:10%;left:-60px;--dur:18s;--delay:-8s"></div>
-      <div class="orb" style="width:250px;height:250px;top:40%;left:50%;--dur:25s;--delay:-2s"></div>
-    </div>
+    <div class="hero-bg" aria-hidden="true"></div>
 
-    <div class="hero-content">
-      <img src="img/logo-latitude-canine.webp" srcset="img/logo-latitude-canine-256.webp 256w, img/logo-latitude-canine.webp 420w" sizes="(max-width: 600px) 130px, 210px" alt="Latitude Canine" class="hero-logo" width="210" height="210" fetchpriority="high">
-      <h1 class="hero-title" id="hero-title">Éducateur comportementaliste canin à La Rochelle</h1>
-      <p class="hero-slogan">"Gardez le cap, et trouvez la bonne attitude"</p>
-      <p class="hero-subtitle">Jean-David Debras · Éducateur comportementaliste certifié</p>
-      <p class="hero-subtitle">· La Rochelle &amp; environs ·</p>
-      <div class="hero-cta">
-        <a href="contact.html" class="btn btn-primary">Me contacter</a>
-        <a href="apropos.html" class="btn btn-outline">En savoir plus</a>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <p class="hero-kicker">Jean-David Debras &amp; Thémis</p>
+        <h1 class="hero-title" id="hero-title">Éducateur comportementaliste canin à La Rochelle</h1>
+        <p class="hero-slogan">"Gardez le cap, et trouvez la bonne attitude"</p>
+        <p class="hero-lead">Éducateur comportementaliste certifié, méthodes 100&nbsp;% positives. Je viens chez vous, à La Rochelle et alentour, du chiot qui découvre tout au chien qui réagit à tout.</p>
+        <div class="hero-cta">
+          <a href="contact.html" class="btn btn-primary">Me contacter</a>
+          <a href="#services" class="btn btn-outline">Voir les prestations</a>
+        </div>
+        <a class="hero-tel" href="tel:+33602157644">ou appelez le <strong>06 02 15 76 44</strong></a>
+      </div>
+
+      <div class="hero-visuel">
+        <span class="hero-boussole" aria-hidden="true"></span>
+        <figure class="tirage hero-photo" style="--r:2.5deg">
+          <img src="img/jddphotopp.webp" width="700" height="791" fetchpriority="high" alt="Jean-David Debras accroupi dans un champ avec un de ses chiens">
+        </figure>
+        <figure class="tirage hero-photo-2" style="--r:-7deg">
+          <img src="img/photos/chiot-corgi-480.webp" width="480" height="600" alt="Chiot corgi qui lève les yeux vers l'éducateur">
+        </figure>
+        <img class="hero-tampon" src="img/logo-latitude-canine-256.webp" width="256" height="256" alt="Latitude Canine">
       </div>
     </div>
 
@@ -168,19 +177,23 @@
   <!-- ═══════════════ SERVICES ═══════════════ -->
   <section class="services" id="services">
     <div class="container">
-      <div class="services-header text-center fade-in">
-        <p class="section-label">Ce que je propose</p>
-        <h2 class="section-title">Des programmes adaptés<br>à chaque chien</h2>
+      <div class="services-header fade-in">
+        <div>
+          <p class="section-label">Ce que je propose</p>
+          <h2 class="section-title">Des programmes adaptés<br>à chaque chien</h2>
+        </div>
         <p class="section-sub">Des séances pensées pour vous et votre compagnon, basées sur le respect mutuel et la bienveillance. Curieux d'un programme ? Cliquez dessus pour en savoir plus.</p>
       </div>
       <div class="services-grid">
                 <!-- Bilan comportementaliste -->
-        <article class="service-card fade-in" data-expandable data-image="img/surpris.webp" data-price="80€">
+        <article class="service-card fade-in" data-expandable data-image="img/surpris-detoure.webp" data-price="80€">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
-              <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
-              <path d="M9 14l2 2 4-4"/>
+            <svg class="ico-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <g class="i-planche">
+                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
+              </g>
+              <path class="i-trace" pathLength="1" d="M9 14l2 2 4-4"/>
             </svg>
           </div>
           <h3>Première rencontre chien</h3>
@@ -197,10 +210,10 @@
         </article>
       
                 <!-- Cours chiot -->
-        <article class="service-card fade-in" data-expandable data-image="img/bebe.webp" data-price="80€">
+        <article class="service-card fade-in" data-expandable data-image="img/bebe-detoure.webp" data-price="80€">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            <svg class="ico-coeur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path class="i-coeur" d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
             </svg>
           </div>
           <h3>Première rencontre chiot</h3>
@@ -216,12 +229,13 @@
           </a>
         </article>
         <!-- Cours particuliers -->
-        <article class="service-card fade-in" data-expandable data-image="img/en-laisse.webp" data-price="55€">
+        <article class="service-card fade-in" data-expandable data-image="img/en-laisse-detoure.webp" data-price="55€">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="ico-cible" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle class="i-onde" cx="12" cy="12" r="6"/>
               <circle cx="12" cy="12" r="10"/>
               <circle cx="12" cy="12" r="6"/>
-              <circle cx="12" cy="12" r="2"/>
+              <circle class="i-centre" cx="12" cy="12" r="2"/>
             </svg>
           </div>
           <h3>Cours individuel chien</h3>
@@ -240,13 +254,17 @@
 
 
         <!-- Cours collectifs -->
-        <article class="service-card fade-in delay-1" data-expandable data-image="img/gentil.webp" data-price="15€">
+        <article class="service-card fade-in delay-1" data-expandable data-image="img/gentil-detoure.webp" data-price="15€">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-              <circle cx="9" cy="7" r="4"/>
-              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
-              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            <svg class="ico-groupe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <g class="i-p2">
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </g>
+              <g class="i-p1">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+              </g>
             </svg>
           </div>
           <h3>Cours collectifs</h3>
@@ -265,10 +283,13 @@
         <!-- Promenades collectives -->
         <article class="service-card fade-in delay-2" data-expandable data-price="10€">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/>
-              <line x1="8" y1="2" x2="8" y2="18"/>
-              <line x1="16" y1="6" x2="16" y2="22"/>
+            <svg class="ico-carte" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <g class="i-pli">
+                <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/>
+                <line x1="8" y1="2" x2="8" y2="18"/>
+                <line x1="16" y1="6" x2="16" y2="22"/>
+              </g>
+              <path class="i-route" pathLength="1" d="M3.5 17.5c2-3 3.5-1 5-4s3.5-2 5-1.5 3-3 5.5-5" stroke-width="1.6" stroke-dasharray="0.001 0.085"/>
             </svg>
           </div>
           <h3>Promenades collectives</h3>
@@ -287,9 +308,9 @@
 
 
         <!-- Cours chien à problème -->
-        <article class="service-card fade-in delay-1" data-expandable data-image="img/agressif.webp" data-price="Sur devis">
+        <article class="service-card fade-in delay-1" data-expandable data-image="img/agressif-detoure.webp" data-price="Sur devis">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="ico-reactif" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="10"/>
               <path d="M12 8v4"/>
               <path d="M12 16h.01"/>
@@ -309,10 +330,11 @@
         </article>
 
         <!-- Sortie de chien -->
-        <article class="service-card fade-in delay-2" data-expandable data-image="img/en-laisse.webp" data-price="20€">
+        <article class="service-card fade-in delay-2" data-expandable data-image="img/en-laisse-detoure.webp" data-price="20€">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            <svg class="ico-ecg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline class="i-ecg-fond" points="2 12 6 12 9 3 15 21 18 12 22 12"/>
+              <polyline class="i-ecg" pathLength="1" points="2 12 6 12 9 3 15 21 18 12 22 12"/>
             </svg>
           </div>
           <h3>Dog walking</h3>
@@ -331,10 +353,10 @@
         <!-- Accompagnement adoption -->
         <article class="service-card fade-in" data-expandable data-price="40€">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3 12l9-9 9 9"/>
-              <path d="M5 10v11h14V10"/>
-              <path d="M9 21v-7h6v7"/>
+            <svg class="ico-maison" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path class="i-toit" pathLength="1" d="M3 12l9-9 9 9"/>
+              <path class="i-murs" pathLength="1" d="M5 10v11h14V10"/>
+              <path class="i-porte" pathLength="1" d="M9 21v-7h6v7"/>
             </svg>
           </div>
           <h3>Accompagnement acquisition et arrivée de votre nouveau compagnon</h3>
@@ -374,6 +396,80 @@
     </div>
   </div>
 
+  <!-- ═══════════════ SUR LE TERRAIN (photos) ═══════════════ -->
+  <section class="terrain" aria-labelledby="terrain-title">
+    <div class="container">
+      <div class="terrain-head fade-in">
+        <p class="section-label">Sur le terrain</p>
+        <h2 class="section-title" id="terrain-title">Quelques chiens accompagnés</h2>
+        <p>Ils ont tous fini par lever les yeux. Photos prises en séance et en balade, autour de La Rochelle.</p>
+      </div>
+    </div>
+
+    <div class="terrain-table">
+      <div class="terrain-item" style="--w:clamp(170px,22vw,270px);--m:0 -10px 0 0;--v:-0.35">
+        <a class="tirage a-poser" href="education-chiot-la-rochelle.html" data-vt="vt-chiot" data-prestation="Voir l'éducation du chiot" style="--r:-2.5deg;--dx:-40px;--d:.05s">
+          <span class="flip" data-sequence="0:2600,1:250,2:1500,1:250">
+            <img class="on" src="img/photos/chiot-samoyede-1-480.webp" srcset="img/photos/chiot-samoyede-1-480.webp 480w, img/photos/chiot-samoyede-1-960.webp 960w" sizes="(max-width: 760px) 62vw, 270px" width="480" height="600" loading="lazy" alt="Chiot samoyède blanc assis sur le carrelage, qui tourne la tête vers l'éducateur">
+            <img src="img/photos/chiot-samoyede-2-480.webp" srcset="img/photos/chiot-samoyede-2-480.webp 480w, img/photos/chiot-samoyede-2-960.webp 960w" sizes="(max-width: 760px) 62vw, 270px" width="480" height="600" loading="lazy" alt="">
+            <img src="img/photos/chiot-samoyede-3-480.webp" srcset="img/photos/chiot-samoyede-3-480.webp 480w, img/photos/chiot-samoyede-3-960.webp 960w" sizes="(max-width: 760px) 62vw, 270px" width="480" height="600" loading="lazy" alt="">
+          </span>
+        </a>
+      </div>
+      <div class="terrain-item" style="--w:clamp(170px,20vw,250px);--m:0 -6px;--v:0.25">
+        <a class="tirage tirage-video a-poser" href="promenades-collectives-chien-la-rochelle.html" data-vt="vt-balade" data-prestation="Voir les promenades collectives" style="--r:1.5deg;--d:.18s">
+          <video data-auto muted loop playsinline preload="none" poster="img/photos/balade-affiche.webp" width="432" height="768" aria-label="Vidéo : promenade collective en forêt, trois chiens en liberté sur le chemin">
+            <source src="img/photos/balade.mp4" type="video/mp4">
+          </video>
+        </a>
+      </div>
+      <div class="terrain-item" style="--w:clamp(160px,20vw,240px);--m:30px 0 0 -12px;--v:-0.55">
+        <a class="tirage a-poser" href="bilan-comportemental-chien-la-rochelle.html" data-vt="vt-bilan" data-prestation="Voir la première rencontre chien" style="--r:3.5deg;--dx:40px;--d:.3s">
+          <img src="img/photos/malamute-480.webp" srcset="img/photos/malamute-480.webp 480w, img/photos/malamute-960.webp 960w" sizes="(max-width: 760px) 62vw, 240px" width="480" height="600" loading="lazy" alt="Malamute assis, gueule ouverte, qui regarde l'éducateur">
+        </a>
+      </div>
+
+      <span class="terrain-saut" aria-hidden="true"></span>
+
+      <div class="terrain-item" style="--w:clamp(140px,16vw,200px);--m:-70px -8px 0 0;--v:0.45">
+        <a class="tirage a-poser" href="cours-individuel-chien-la-rochelle.html" data-vt="vt-individuel" data-prestation="Voir les cours individuels" style="--r:-4deg;--dx:-30px;--d:.1s">
+          <img src="img/photos/golden-480.webp" srcset="img/photos/golden-480.webp 480w, img/photos/golden-960.webp 960w" sizes="(max-width: 760px) 62vw, 200px" width="480" height="600" loading="lazy" alt="Jeune golden retriever couché sur le parquet, attentif">
+        </a>
+      </div>
+      <div class="terrain-item" style="--w:clamp(140px,15vw,190px);--m:-10px -4px 0;--v:-0.2">
+        <a class="tirage a-poser" href="accompagnement-adoption-chien-la-rochelle.html" data-vt="vt-adoption" data-prestation="Voir l'accompagnement à l'adoption" style="--r:2deg;--d:.22s">
+          <img src="img/photos/chiot-corgi-480.webp" srcset="img/photos/chiot-corgi-480.webp 480w, img/photos/chiot-corgi-960.webp 960w" sizes="(max-width: 760px) 62vw, 190px" width="480" height="600" loading="lazy" alt="Chiot corgi debout sur le carrelage, oreilles dressées, qui lève les yeux vers l'éducateur">
+        </a>
+      </div>
+      <div class="terrain-item" style="--w:clamp(140px,16vw,200px);--m:-50px -6px 0;--v:0.6">
+        <a class="tirage a-poser" href="chien-reactif-la-rochelle.html" data-vt="vt-reactif" data-prestation="Voir la gestion de la réactivité" style="--r:-1.5deg;--d:.36s">
+          <img src="img/photos/berger-australien-480.webp" srcset="img/photos/berger-australien-480.webp 480w, img/photos/berger-australien-960.webp 960w" sizes="(max-width: 760px) 62vw, 200px" width="480" height="600" loading="lazy" alt="Berger australien tricolore assis, concentré sur l'éducateur">
+        </a>
+      </div>
+      <div class="terrain-item" style="--w:clamp(140px,16vw,205px);--m:0 0 0 -10px;--v:-0.4">
+        <a class="tirage a-poser" href="cours-collectifs-chien-la-rochelle.html" data-vt="vt-collectifs" data-prestation="Voir les cours collectifs" style="--r:3deg;--dx:30px;--d:.28s">
+          <img src="img/photos/chien-noir-exterieur-480.webp" srcset="img/photos/chien-noir-exterieur-480.webp 480w, img/photos/chien-noir-exterieur-960.webp 960w" sizes="(max-width: 760px) 62vw, 205px" width="480" height="600" loading="lazy" alt="Chien noir au collier rouge assis dans l'herbe, attentif à l'éducateur">
+        </a>
+      </div>
+    </div>
+
+    <p class="terrain-more fade-in">D'autres photos et vidéos sur <a href="https://www.instagram.com/latitude.canine17/" target="_blank" rel="noopener noreferrer">Instagram</a>.</p>
+  </section>
+
+  <!-- Visionneuse des photos -->
+  <dialog class="visionneuse" id="visionneuse" aria-label="Photo en grand">
+    <figure class="tirage">
+      <img src="data:," alt="" hidden>
+      <video muted loop playsinline controls hidden></video>
+    </figure>
+    <div class="visionneuse-bas">
+      <a class="btn btn-primary visionneuse-lien" href="/">Voir la prestation</a>
+      <button class="visionneuse-fermer" type="button" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </dialog>
+
   <!-- ═══════════════ ZONE D'INTERVENTION ═══════════════ -->
   <section class="zone-section">
     <div class="container">
@@ -400,10 +496,19 @@
 
   <!-- ═══════════════ CTA ═══════════════ -->
   <section class="cta-band">
-    <div class="container">
-      <h2 class="fade-in">Prêt à commencer l'aventure ?</h2>
-      <p class="fade-in delay-1">Racontez-moi où vous en êtes avec votre chien — on regarde ensemble ce qui peut vous aider. Premier échange gratuit, sans engagement.</p>
-      <a href="contact.html" class="btn btn-primary fade-in delay-2">Contactez-moi</a>
+    <div class="container cta-inner">
+      <figure class="tirage cta-photo" style="--r:-3deg" aria-hidden="true">
+        <img src="img/jddphotopp.webp" width="700" height="791" loading="lazy" alt="">
+      </figure>
+      <div class="cta-text">
+        <h2 class="fade-in">Prêt à commencer l'aventure ?</h2>
+        <p class="fade-in delay-1">Racontez-moi où vous en êtes avec votre chien — on regarde ensemble ce qui peut vous aider. Premier échange gratuit, sans engagement.</p>
+        <div class="cta-actions fade-in delay-2">
+          <a href="contact.html" class="btn btn-primary">Contactez-moi</a>
+          <a class="cta-tel" href="tel:+33602157644">ou appelez le <strong>06 02 15 76 44</strong></a>
+        </div>
+        <p class="cta-signature" aria-hidden="true">— Jean-David</p>
+      </div>
     </div>
   </section>
 
@@ -440,14 +545,14 @@
         </div>
         <div class="footer-col">
           <p class="footer-title">Contact</p>
-          <p class="footer-contact-line">
+          <a class="footer-contact-line" href="tel:+33602157644">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.78a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z"/></svg>
             06 02 15 76 44
-          </p>
-          <p class="footer-contact-line">
+          </a>
+          <a class="footer-contact-line" href="mailto:latitude.canine17@gmail.com">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             latitude.canine17@gmail.com
-          </p>
+          </a>
           <p class="footer-contact-line">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             La Rochelle (17)
