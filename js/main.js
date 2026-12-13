@@ -44,7 +44,9 @@ const fadeEls = document.querySelectorAll('.fade-in');
 if (fadeEls.length) {
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  // Seuil à 0 : un long article (pages prestations sur téléphone) ne montre
+  // jamais 12 % de sa hauteur sur le premier écran et restait invisible.
+  }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
   fadeEls.forEach(el => io.observe(el));
 }
 
@@ -466,7 +468,8 @@ window.addEventListener('pagereveal', (e) => {
     x.classList.add('visible');
     x.classList.remove('a-poser');
   });
-  if (el) el.classList.remove('a-poser');
+  // La photo arrive de l'accueil déjà développée : on ne rejoue pas l'effet
+  if (el) el.classList.remove('a-poser'), el.classList.add('developpee');
   nommer(el, e.viewTransition);
   e.viewTransition.finished.finally(() => root.classList.remove('vt-arrivee'));
 });
