@@ -1433,8 +1433,8 @@ select.form-control { cursor: pointer; }
   margin-bottom: 1.25rem;
 }
 .form-check input[type="checkbox"] {
-  width: 18px; height: 18px;
-  margin-top: 2px;
+  width: 24px; height: 24px;
+  margin-top: 1px;
   flex-shrink: 0;
   accent-color: var(--c-primary);
   cursor: pointer;
@@ -2379,3 +2379,35 @@ summary:focus-visible,
   box-shadow: 0 0 0 6px var(--c-darkest);
 }
 .form-control:focus-visible { box-shadow: none; }
+
+/* =============================================
+   CONFORT TACTILE
+   Sur écran tactile, chaque lien ou contrôle offre au moins 44 px de haut.
+   ============================================= */
+@media (max-width: 768px), (pointer: coarse) {
+  .footer-col ul li { margin-bottom: 0; }
+  .footer-col ul li a,
+  a.footer-contact-line,
+  .footer-bottom a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  a.footer-contact-line { display: flex; margin-bottom: 0; }
+  .form-check { min-height: 44px; }
+  /* zone de toucher agrandie sans changer la mise en page */
+  .service-toggle,
+  .pricing-row-main h3 a { position: relative; }
+  .service-toggle::after,
+  .pricing-row-main h3 a::after {
+    content: '';
+    position: absolute;
+    inset: -12px -4px;
+  }
+  /* la feuille de Leaflet est chargée après la nôtre : sélecteur plus précis */
+  .leaflet-container.leaflet-touch .leaflet-bar a {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+  }
+}
