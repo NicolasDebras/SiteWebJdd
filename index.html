@@ -143,6 +143,23 @@
         <figure class="tirage hero-photo-2" style="--r:-7deg">
           <img src="img/photos/chiot-corgi-480.webp" width="480" height="600" alt="Chiot corgi qui lève les yeux vers l'éducateur">
         </figure>
+        <script>
+          // Un chien différent à chaque visite (le corgi reste si le script ne tourne pas)
+          (function () {
+            var chiens = [
+              ['chiot-corgi', "Chiot corgi qui lève les yeux vers l'éducateur"],
+              ['chiot-samoyede-1', "Chiot samoyède blanc assis sur le carrelage, qui tourne la tête vers l'éducateur"],
+              ['malamute', "Malamute assis, gueule ouverte, qui regarde l'éducateur"],
+              ['golden', "Jeune golden retriever couché sur le parquet, attentif"],
+              ['berger-australien', "Berger australien tricolore assis, concentré sur l'éducateur"],
+              ['chien-noir-exterieur', "Chien noir au collier rouge assis dans l'herbe, attentif à l'éducateur"]
+            ];
+            var c = chiens[Math.floor(Math.random() * chiens.length)];
+            var img = document.currentScript.previousElementSibling.querySelector('img');
+            img.src = 'img/photos/' + c[0] + '-480.webp';
+            img.alt = c[1];
+          })();
+        </script>
         <img class="hero-tampon" src="img/logo-latitude-canine-256.webp" width="256" height="256" alt="Latitude Canine">
       </div>
     </div>
