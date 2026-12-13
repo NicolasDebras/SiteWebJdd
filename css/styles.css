@@ -1248,25 +1248,44 @@ body.modal-open { overflow: hidden; }
   pointer-events: none;
 }
 .insta-section > .container { position: relative; z-index: 1; }
-.insta-card {
-  max-width: 560px;
-  margin: 0 auto;
-  text-align: center;
-}
-.insta-icon {
-  width: 64px;
-  height: 64px;
-  margin: 0 auto 1.25rem;
-  border-radius: var(--radius);
-  display: flex;
+/* Trois tirages carrés en éventail, comme sortis d'un fil Instagram */
+.insta-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2.5rem, 6vw, 5rem);
   align-items: center;
-  justify-content: center;
-  color: #fff;
-  background: linear-gradient(135deg, #f9ce34, #ee2a7b, #6228d7);
-  box-shadow: var(--shadow);
+  max-width: 1000px;
 }
-.insta-icon svg { width: 32px; height: 32px; }
-.insta-card .section-title { font-size: clamp(1.3rem, 3vw, 1.7rem); }
+.insta-photos {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  aspect-ratio: 1.3 / 1;
+  justify-self: center;
+}
+.insta-photos .insta-tirage {
+  position: absolute;
+  width: 45%;
+  padding: 7px 7px 1.7rem;
+}
+.insta-photos .insta-tirage img { aspect-ratio: 1 / 1; }
+.insta-tirage:nth-child(1) { left: 0; top: 16%; }
+.insta-tirage:nth-child(2) { left: 28%; top: 0; z-index: 2; }
+.insta-tirage:nth-child(3) { right: 0; top: 20%; z-index: 3; }
+/* Au survol, l'éventail s'ouvre */
+.insta-photos:hover .insta-tirage:nth-child(1) { transform: translate(-12px, 6px) rotate(calc(var(--r) - 3deg)); }
+.insta-photos:hover .insta-tirage:nth-child(2) { transform: translateY(-10px) rotate(var(--r)); }
+.insta-photos:hover .insta-tirage:nth-child(3) { transform: translate(12px, 6px) rotate(calc(var(--r) + 3deg)); }
+.insta-text .section-title { font-size: clamp(1.6rem, 3.6vw, 2.2rem); overflow-wrap: anywhere; }
+.insta-text .section-title a { color: inherit; text-decoration: none; }
+.insta-text .section-title a:hover { color: var(--c-primary); }
+.insta-text .section-sub { margin: 0 0 1.6rem; }
+.insta-btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+@media (max-width: 760px) {
+  .insta-inner { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .insta-photos { max-width: 380px; }
+}
 
 /* =============================================
    CONTACT PAGE
