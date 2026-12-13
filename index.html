@@ -138,48 +138,24 @@
       <div class="hero-visuel">
         <span class="hero-boussole" aria-hidden="true"></span>
         <figure class="tirage hero-photo" style="--r:2.5deg">
-          <img src="img/photos/themis-foret-900.webp" srcset="img/photos/themis-foret-480.webp 480w, img/photos/themis-foret-900.webp 900w" sizes="(max-width: 600px) 86vw, (max-width: 900px) 290px, 360px" width="480" height="600" fetchpriority="high" alt="Thémis, chienne blanche aux oreilles noires, assise dans un sous-bois, la tête levée" style="object-position:center 50%">
+          <img src="img/jddphotopp.webp" width="700" height="791" fetchpriority="high" alt="Jean-David Debras accroupi dans un champ avec Thémis">
+        </figure>
+        <figure class="tirage hero-photo-2" style="--r:-7deg">
+          <img src="img/photos/themis-foret-480.webp" width="480" height="600" alt="Thémis, chienne blanche aux oreilles noires, assise dans un sous-bois, la tête levée">
         </figure>
         <script>
-          // Une photo de Thémis différente à chaque visite (la forêt reste si le script ne tourne pas).
-          // Le 4e champ cadre la photo pour que Thémis reste visible dans les formats recadrés.
+          // Une photo de Thémis différente à chaque visite (la forêt reste si le script ne tourne pas)
           (function () {
             var photos = [
-              ['themis-foret', 900, "Thémis, chienne blanche aux oreilles noires, assise dans un sous-bois, la tête levée", '50%'],
-              ['themis-plage', 960, "Thémis qui court vers l'objectif sur le sable mouillé, gueule ouverte", '45%'],
-              ['themis-paille', 960, "Thémis assise en haut d'un gros rouleau de paille, dans un champ moissonné au soleil couchant", '18%'],
-              ['themis-soleil', 960, "Thémis et un autre chien noir et blanc dans l'herbe au soleil, qui lèvent les yeux vers l'objectif", '60%']
+              ['themis-foret-480', "Thémis, chienne blanche aux oreilles noires, assise dans un sous-bois, la tête levée"],
+              ['themis-plage-480', "Thémis qui court vers l'objectif sur le sable mouillé, gueule ouverte"],
+              ['themis-paille-portrait-480', "Thémis assise en haut d'un gros rouleau de paille, au soleil couchant"],
+              ['themis-soleil-480', "Thémis et un autre chien noir et blanc dans l'herbe au soleil, qui lèvent les yeux vers l'objectif"]
             ];
             var p = photos[Math.floor(Math.random() * photos.length)];
             var img = document.currentScript.previousElementSibling.querySelector('img');
-            var base = 'img/photos/' + p[0];
-            img.srcset = base + '-480.webp 480w, ' + base + '-' + p[1] + '.webp ' + p[1] + 'w';
-            img.src = base + '-' + p[1] + '.webp';
-            img.alt = p[2];
-            img.style.objectPosition = 'center ' + p[3];
-          })();
-        </script>
-        <figure class="tirage hero-photo-2" style="--r:-7deg">
-          <img src="img/photos/chiot-corgi-480.webp" width="480" height="600" alt="Chiot corgi qui lève les yeux vers l'éducateur">
-        </figure>
-        <script>
-          // Un chien différent à chaque visite (le corgi reste si le script ne tourne pas)
-          (function () {
-            var chiens = [
-              ['chiot-corgi', "Chiot corgi qui lève les yeux vers l'éducateur"],
-              ['chiot-samoyede-1', "Chiot samoyède blanc assis sur le carrelage, qui tourne la tête vers l'éducateur"],
-              ['malamute', "Malamute assis, gueule ouverte, qui regarde l'éducateur"],
-              ['golden', "Jeune golden retriever couché sur le parquet, attentif"],
-              ['berger-australien', "Berger australien tricolore assis, concentré sur l'éducateur"],
-              ['chien-noir-exterieur', "Chien noir au collier rouge assis dans l'herbe, attentif à l'éducateur"],
-              ['corgi-allonge', "Chiot corgi allongé à plat ventre sur le carrelage, pattes arrière étendues"],
-              ['chiot-samoyede-cache-1', "Chiot samoyède blanc couché sous une chaise, entre les manteaux, qui regarde l'éducateur"],
-              ['chiot-samoyede-cache-2', "Chiot samoyède blanc caché sous une chaise, qui tourne la tête"]
-            ];
-            var c = chiens[Math.floor(Math.random() * chiens.length)];
-            var img = document.currentScript.previousElementSibling.querySelector('img');
-            img.src = 'img/photos/' + c[0] + '-480.webp';
-            img.alt = c[1];
+            img.src = 'img/photos/' + p[0] + '.webp';
+            img.alt = p[1];
           })();
         </script>
         <img class="hero-tampon" src="img/logo-latitude-canine-256.webp" width="256" height="256" alt="Latitude Canine">
@@ -537,7 +513,7 @@
   <section class="cta-band">
     <div class="container cta-inner">
       <figure class="tirage cta-photo" style="--r:-3deg" aria-hidden="true">
-        <img src="img/photos/themis-paille-portrait-480.webp" width="480" height="600" loading="lazy" alt="">
+        <img src="img/jddphotopp.webp" width="700" height="791" loading="lazy" alt="">
       </figure>
       <div class="cta-text">
         <h2 class="fade-in">Prêt à commencer l'aventure ?</h2>
