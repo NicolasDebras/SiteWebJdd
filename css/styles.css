@@ -879,6 +879,33 @@ body.modal-open { overflow: hidden; }
 }
 
 /* Values */
+/* Thémis : une pellicule de tirages sur fond marine, comme à l'accueil */
+.themis-section {
+  padding: var(--pad-section) 0 calc(var(--pad-section) + 1rem);
+  background: linear-gradient(160deg, var(--c-navy) 0%, var(--c-darkest) 60%, var(--c-primary) 100%);
+  overflow: hidden;
+}
+.themis-head { margin-bottom: 2.6rem; }
+.themis-head .section-label { color: var(--c-secondary); }
+.themis-head .section-title { color: #fff; margin: 0; }
+.themis-pellicule {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.2rem 1.2rem;
+  align-items: start;
+}
+.themis-pellicule .tirage:nth-child(even) { margin-top: 1.6rem; }
+.themis-pellicule .tirage:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 0.6rem);
+}
+@media (min-width: 760px) {
+  .themis-pellicule { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.6rem; }
+  .themis-pellicule .tirage:last-child:nth-child(odd) { grid-column: auto; width: auto; }
+}
+.themis-pellicule figcaption { font-size: var(--fs-hand); }
+
 .values-section {
   padding: var(--pad-section) 0;
   background: var(--c-light-blue);
