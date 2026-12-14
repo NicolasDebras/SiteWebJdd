@@ -247,6 +247,13 @@ if (form) {
   const formWrap    = document.getElementById('formWrap');
   const formSuccess = document.getElementById('formSuccess');
 
+  // Sujet prérempli quand on arrive depuis une prestation (contact.html?sujet=chiot)
+  const sujetDemande = new URLSearchParams(location.search).get('sujet');
+  const sujetSelect  = document.getElementById('sujet');
+  if (sujetDemande && sujetSelect && sujetSelect.querySelector(`option[value="${CSS.escape(sujetDemande)}"]`)) {
+    sujetSelect.value = sujetDemande;
+  }
+
   function validateField(field) {
     const errEl = document.getElementById(field.id + '-error');
     let msg = '';

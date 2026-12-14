@@ -4,3 +4,6 @@ img/photo/
 
 # Captures d'audit de design (outil de travail, jamais publié)
 design-audit/
+
+# Fichiers système macOS
+.DS_Store
